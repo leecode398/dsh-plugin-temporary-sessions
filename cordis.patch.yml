@@ -1,0 +1,3 @@
+- insert:
+    - id: temporary-sessions
+      name: '@local/dsh-plugin-temporary-sessions'

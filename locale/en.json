@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Temporary sessions",
+    "description": "Registers a native Temporary sessions group in the Workspace list. Create a conversation directly from the group's + action and use the built-in Workspace operations for collapsing, search, pinning, archiving, and ordering.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

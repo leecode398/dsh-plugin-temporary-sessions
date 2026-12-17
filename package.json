@@ -1,0 +1,50 @@
+{
+  "name": "@local/dsh-plugin-temporary-sessions",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Registers a native temporary-sessions Workspace in the DeepSeek Harness sidebar.",
+  "author": "leecode398",
+  "homepage": "https://github.com/leecode398/dsh-plugin-temporary-sessions#readme",
+  "bugs": {
+    "url": "https://github.com/leecode398/dsh-plugin-temporary-sessions/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leecode398/dsh-plugin-temporary-sessions.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "temporary-sessions",
+    "workspace"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs && node test/host.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "scripts",
+    "test"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
