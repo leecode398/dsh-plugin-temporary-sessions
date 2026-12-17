@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Temporary sessions",
-    "description": "Registers a native Temporary sessions group in the Workspace list. Create a conversation directly from the group's + action and use the built-in Workspace operations for collapsing, search, pinning, archiving, and ordering.",
+    "description": "Registers a native Temporary sessions group that always stays at the top of the Workspace list, and gives every newly created temporary session its own working directory, so separate sessions no longer share files. Built-in Workspace operations remain unchanged.",
     "detail": "docs/DETAIL.en.md"
   }
 }
